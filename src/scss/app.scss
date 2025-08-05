@@ -1,0 +1,17 @@
+@import "~bootstrap/scss/bootstrap";
+@import "~bootstrap-icons/font/bootstrap-icons.css";
+
+.bg-image{
+    --opacidad-negro: 0.6;
+    background-image: linear-gradient(rgba(0, 0, 0, var(--opacidad-negro)), rgba(0, 0, 0, var(--opacidad-negro))),  url('http://localhost:9002/login/public/images/globe.jpg');
+    background-size:cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.bg-image-modal{
+    background-image: url('http://localhost:9001/login/public/images/spla.png');
+    background-size:cover;
+    background-repeat: no-repeat;
+    // min-height: 100vh;
+}
